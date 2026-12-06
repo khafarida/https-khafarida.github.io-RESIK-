@@ -1,1 +1,1 @@
-![Cover Profil](https://Senyum-Ceria-Bu-Ida-di-Taman.com/banner.png)
+![Cover Profil][Senyum Ceria Bu Ida di Taman.png]
